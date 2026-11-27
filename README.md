@@ -6,7 +6,7 @@ I make small, free apps that do one thing well: for hiking, browsing, photos and
 
 | | App | |
 |---|---|---|
-| <img src="https://amandiofr.github.io/icons/blrando.png" width="40" alt=""> | **[BLRando](https://amandiofr.github.io/BLRando/)** | A hiking map for your phone, also on your Samsung Galaxy Watch. *Android* |
+| <img src="https://amandiofr.github.io/icons/blrando.png" width="40" alt=""> | **[BLRando](https://amandiofr.github.io/BLRando/)** | A hiking map for your phone, also on your smartwatch. *Android* |
 | <img src="https://amandiofr.github.io/icons/blbrowser.png" width="40" alt=""> | **[BLBrowser](https://amandiofr.github.io/BLBrowser/)** | A full-screen browser, nothing around the page. Ads blocked. *Android, Android TV* |
 | <img src="https://amandiofr.github.io/icons/photocompressor.svg" width="40" alt=""> | **[Photo Compressor](https://amandiofr.github.io/PhotoCompressor/)** | Phone full? Compress your photos in one tap, right on the phone. *Android* |
 | <img src="https://amandiofr.github.io/icons/lanterna.png" width="40" alt=""> | **[Lanterna](https://amandiofr.github.io/Lanterna/)** | A flashlight and nothing else. *Android* |
