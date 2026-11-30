@@ -12,7 +12,7 @@ I make small, free apps that do one thing well: for hiking, browsing, photos and
 | <img src="https://amandiofr.github.io/icons/lanterna.png" width="40" alt=""> | **[Lanterna](https://amandiofr.github.io/Lanterna/)** | A flashlight and nothing else. *Android* |
 | <img src="https://amandiofr.github.io/icons/gpxmanager.png" width="40" alt=""> | **[GpxManager](https://amandiofr.github.io/GpxManager/)** | See your GPS tracks on a map and clean them up. *Windows* |
 | <img src="https://amandiofr.github.io/icons/photoextractor.svg" width="40" alt=""> | **[PhotoExtractor](https://amandiofr.github.io/PhotoExtractor/)** | Digitise old photo albums: each photo out of the page, straight. *Windows* |
-| <img src="https://amandiofr.github.io/icons/bestpics.png" width="40" alt=""> | **[BestPics](https://amandiofr.github.io/BestPics/)** | Picks the best bird photos of an outing: sharp, close, eye visible, one per burst. *Windows* |
+| <img src="https://amandiofr.github.io/icons/bestbirdpics.png" width="40" alt=""> | **[BestBirdPics](https://amandiofr.github.io/BestBirdPics/)** | Picks the best bird photos of an outing: sharp, close, eye visible, one per burst. *Windows* |
 | <img src="https://amandiofr.github.io/icons/kodimovemovie.png" width="40" alt=""> | **[KodiMoveMovie](https://amandiofr.github.io/KodiMoveMovie/)** | Move a movie to another folder in Kodi without losing its poster and details. *Kodi* |
 | <img src="https://amandiofr.github.io/icons/genealogie.png" width="40" alt=""> | **[Généalogie Familiale](https://amandiofr.github.io/Genealogie-Familiale/)** | A private family website: tree, photos, stories, recipes. *Web* |
 
