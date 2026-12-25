@@ -1,6 +1,6 @@
 ### Hi 👋
 
-I make small, free apps that do one thing well: for hiking, browsing, photos and GPS tracks.
+I make free, ad-free apps that stick to the essentials: for hiking, browsing, photos and GPS tracks.
 
 **See them all, with screenshots: [click here](https://amandiofr.github.io/)**
 
